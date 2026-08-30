@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Tanisha Mangal 👋
 
-<!--
-**mangaltanisha200615-blip/mangaltanisha200615-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE Undergraduate at Delhi Technological University (DTU)
 
-Here are some ideas to get you started:
+💻 Interested in Data Structures & Algorithms, Software Development, and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently strengthening my C++ and Python fundamentals, practicing DSA, and building machine learning projects.
+
+## 🛠️ Skills
+
+**Languages:** C, C++, Python
+**Web:** HTML, CSS
+**Machine Learning:** Pandas, NumPy, Scikit-learn
+**Core CS:** Data Structures & Algorithms, OOP, Operating Systems
+
+## 🚀 Projects
+
+### Student Performance Analytics & Prediction System
+
+A machine learning project for analyzing and predicting student academic performance.
+
+### AI Resume Analyzer
+
+A Flask-based application for resume analysis, skill detection, scoring, and improvement suggestions.
+
+## 📫 Connect with me
+
+* LinkedIn: [Tanisha Mangal](https://www.linkedin.com/in/tanisha-mangal-270873373/)
+* GitHub: [mangaltanisha200615-blip](https://github.com/mangaltanisha200615-blip)
